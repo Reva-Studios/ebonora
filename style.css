@@ -37,6 +37,9 @@ h1 { font-family: 'Newsreader', Georgia, serif; font-weight: 500; color: var(--t
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; }
 .btn.primary { background: linear-gradient(135deg, var(--gold2), var(--gold), #a47d3e); color: var(--ink); }
 .btn.ghost { border: 1px solid rgba(255, 255, 255, 0.18); color: var(--text); }
+.film { max-width: 980px; margin: 48px auto 0; }
+.film video { display: block; width: 100%; height: auto; background: #000; border-radius: 20px; border: 1px solid var(--line); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5); }
+.film + .shots { margin-top: 16px; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 980px; margin: 48px auto 20px; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5); }
 .shots img:first-child { grid-column: 1 / -1; border-radius: 20px; }
