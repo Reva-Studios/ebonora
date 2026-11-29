@@ -37,8 +37,10 @@ h1 { font-family: 'Newsreader', Georgia, serif; font-weight: 500; color: var(--t
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; }
 .btn.primary { background: linear-gradient(135deg, var(--gold2), var(--gold), #a47d3e); color: var(--ink); }
 .btn.ghost { border: 1px solid rgba(255, 255, 255, 0.18); color: var(--text); }
-.shots { display: flex; gap: 18px; justify-content: center; margin: 48px 0 20px; overflow-x: auto; padding-bottom: 8px; }
-.shots img { width: 220px; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); flex: none; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 980px; margin: 48px auto 20px; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5); }
+.shots img:first-child { grid-column: 1 / -1; border-radius: 20px; }
+@media (max-width: 640px) { .shots { grid-template-columns: 1fr; gap: 12px; } }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 40px 0; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
 .card h3 { font-family: 'Newsreader', Georgia, serif; color: var(--text); font-size: 22px; letter-spacing: 0; font-weight: 500; margin-bottom: 6px; }
