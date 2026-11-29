@@ -1,0 +1,58 @@
+/* Fonts are served from this site (no third-party requests). Newsreader and Hanken Grotesk: SIL Open Font License, see /fonts. Built by tools/fonts/build_site_fonts.py. */
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/newsreader-500.woff2') format('woff2'); }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 500; font-display: swap; src: url('fonts/newsreader-500-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/hanken-grotesk-400.woff2') format('woff2'); }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/hanken-grotesk-600.woff2') format('woff2'); }
+:root {
+  --bg: #0b0a0f;
+  --surface: #17141d;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #f4efe6;
+  --text2: #bdb3a6;
+  --muted: #857c72;
+  --gold: #d9b26f;
+  --gold2: #f2d49a;
+  --ink: #1a140c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+body {
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  color: var(--text2);
+  background: radial-gradient(ellipse 80% 40% at 50% -5%, rgba(242, 212, 154, 0.16), transparent 70%), linear-gradient(180deg, #16121c, var(--bg) 40%, #060508);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+a { color: var(--gold2); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 25px; letter-spacing: 0; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+nav a { color: var(--text2); text-decoration: none; margin-left: 18px; font-size: 14px; }
+.hero { text-align: center; padding: 56px 0 30px; }
+.hero img.icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); }
+h1 { font-family: 'Newsreader', Georgia, serif; font-weight: 500; color: var(--text); font-size: clamp(40px, 6.8vw, 72px); line-height: 1.06; margin-top: 22px; letter-spacing: -0.5px; }
+.tag { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(19px, 2.6vw, 24px); color: #d8cdbe; margin-top: 12px; }
+.ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; }
+.btn.primary { background: linear-gradient(135deg, var(--gold2), var(--gold), #a47d3e); color: var(--ink); }
+.btn.ghost { border: 1px solid rgba(255, 255, 255, 0.18); color: var(--text); }
+.shots { display: flex; gap: 18px; justify-content: center; margin: 48px 0 20px; overflow-x: auto; padding-bottom: 8px; }
+.shots img { width: 220px; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); flex: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 40px 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
+.card h3 { font-family: 'Newsreader', Georgia, serif; color: var(--text); font-size: 22px; letter-spacing: 0; font-weight: 500; margin-bottom: 6px; }
+.doc { max-width: 760px; padding: 20px 20px 60px; margin: 0 auto; }
+.doc h1 { font-size: 48px; text-align: left; }
+.doc h2 { font-family: 'Newsreader', Georgia, serif; color: var(--text); font-weight: 500; font-size: 25px; margin: 30px 0 8px; }
+.doc p, .doc li { margin: 8px 0; }
+.doc ul { padding-left: 22px; }
+.note { font-size: 13px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 26px 0 40px; font-size: 13px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; }
+footer a { color: var(--text2); text-decoration: none; }
+footer nav a, footer > div:last-child a { margin-right: 14px; }
+.doc h3 { font-family: 'Hanken Grotesk', system-ui, sans-serif; color: var(--text); font-weight: 600; font-size: 17px; margin: 18px 0 4px; }
+.doc table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 14px; }
+.doc th, .doc td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 8px 10px 8px 0; }
+.doc th { color: var(--text); font-weight: 600; }
+.placeholder { background: rgba(242, 212, 154, 0.18); color: var(--gold2); border-radius: 4px; padding: 0 4px; }

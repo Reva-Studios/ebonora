@@ -1,0 +1,5 @@
+{
+  "_notes": "Read by the app at launch (src/state/updates.ts). Below 'minimum' the app asks for the update and cannot be used until it is installed; below 'latest' it offers the update once on the home screen. Raise 'latest' after each store release; raise 'minimum' only when an old version must stop working. 'store' on iOS is the App Store link once the app is listed. 'message' (optional) replaces the update screen's text.",
+  "android": { "minimum": "1.0.0", "latest": "1.0.0" },
+  "ios": { "minimum": "1.0.0", "latest": "1.0.0" }
+}
